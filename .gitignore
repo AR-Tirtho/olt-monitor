@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log
+devices.db
+.DS_Store
+.env
+debug.js
+telnet_debug_v2.js
+telnet_diag.js
+# Docker artifacts
+Dockerfile
+docker-compose.yml
+.dockerignore
+# Braindump/Conversation logs
+C:\Users\HP\.gemini\antigravity
